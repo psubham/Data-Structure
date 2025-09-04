@@ -1,0 +1,171 @@
+| Keyword / Clue                   | Likely Pattern / Technique         |
+| -------------------------------- | ---------------------------------- |
+| "Contiguous subarray", "max sum" | Kadane's, Sliding Window           |
+| "Subset", "sum = target"         | DP, Backtracking, HashMap          |
+| "Kth largest", "Top K"           | Heap (Priority Queue), QuickSelect |
+| "Sort/merge intervals"           | Greedy, Sorting                    |
+| "Minimum steps", "shortest path" | BFS / Dijkstra                     |
+| "Find in rotated array"          | Modified Binary Search             |
+| "Balanced", "Valid", "Nested"    | Stack                              |
+| "Cycle", "Components"            | DFS / Union Find / Graph Traversal |
+| "Palindrome", "reverse"          | Two Pointer, DP                    |
+| "Number of ways", "count paths"  | DP                                 |
+
+
+🔹 Kadane’s Algorithm
+✅ When: Max contiguous subarray sum/product
+
+🧪 Examples:
+
+Max subarray sum (positive/negative mix)
+
+Max subarray product (modified Kadane)
+
+⚠️ Works with sum; for product, track both max & min.
+
+🔹 Sliding Window
+✅ When: Contiguous range with conditions (length, sum, distinct elements)
+
+🧪 Examples:
+
+Longest substring with K distinct chars
+
+Min size subarray with sum ≥ K
+
+Fixed-length max avg subarray
+
+⚠️ Usually works when all numbers are positive
+
+🔹 Subset / Target Sum
+✅ When: Choose/not choose elements to reach target
+
+🧪 Examples:
+
+Subset sum
+
+Partition equal subset
+
+Combination sum (backtracking)
+
+Count subsets with diff = K (DP)
+
+⚠️ Use DP for counts, Backtracking for combinations
+
+🔹 Heap / Top K
+✅ When: Need top/bottom K items, or dynamic min/max
+
+🧪 Examples:
+
+Kth largest element
+
+Merge K sorted lists
+
+Reorganize string
+
+Sliding window max (Heap or Deque)
+
+⚠️ MinHeap for “top K largest”, MaxHeap for “top K smallest”
+
+🔹 Greedy
+✅ When: Local choices lead to global optimum
+
+🧪 Examples:
+
+Activity selection (interval scheduling)
+
+Jump game
+
+Non-overlapping intervals
+
+Gas station problem
+
+⚠️ Often involves sorting first
+
+🔹 BFS / Dijkstra
+✅ When: Find shortest path or steps in grid/graph
+
+🧪 Examples:
+
+Word ladder
+
+Maze solver
+
+Shortest path in graph
+
+0-1 BFS (using deque)
+
+⚠️ BFS → unweighted; Dijkstra → weighted
+
+🔹 Binary Search (Standard or Modified)
+✅ When: Sorted arrays, or search space that’s monotonic
+
+🧪 Examples:
+
+Search in rotated array
+
+Find min/max in mountain array
+
+Min pages to read in D days (binary search on answer)
+
+⚠️ Always think: Can I binary search on result?
+
+🔹 Stack
+✅ When: Need order tracking, next/prev greater/smaller, rollback
+
+🧪 Examples:
+
+Valid parentheses
+
+Next greater element
+
+Largest rectangle in histogram
+
+Min Stack
+
+⚠️ Use monotonic stack for efficient range queries
+
+🔹 Graph Traversal / DFS / Union-Find
+✅ When: Explore components, detect cycles, build graphs
+
+🧪 Examples:
+
+Number of islands
+
+Detect cycle in graph
+
+Topological sort
+
+Connected components
+
+⚠️ Union-Find is great for disjoint set problems
+
+🔹 Palindrome
+✅ When: Check for symmetry, reverse, or longest palindromic sequence
+
+🧪 Examples:
+
+Longest palindromic substring
+
+Longest palindromic subsequence
+
+Valid palindrome (with ≤1 removal)
+
+⚠️ Use DP for subsequence, center expansion for substrings
+
+🔹 Dynamic Programming (DP)
+✅ When: Problem has overlapping subproblems and optimal substructure
+
+🧪 Examples:
+
+Fibonacci / Climbing stairs
+
+Knapsack / Coin change
+
+Edit distance / LCS
+
+LIS / Matrix path sum
+
+⚠️ Think of state: dp[i][j], and how to transition from previous
+
+Let me know if you want each of these turned into a flashcard set, cheatsheet, or applied to real interview questions.
+
